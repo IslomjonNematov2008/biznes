@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-navy: #071426;
+    --bg-surface: #10243d;
+    --accent-blue: #35c9ff;
+    --accent-cyan: #67d9ff;
+    --text-primary: #ffffff;
+    --text-light: #e8eef5;
+    --text-secondary: #9aaec3;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+    background-color: #071426;
+    color: #ffffff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural grid background without clutter */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(53, 201, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(53, 201, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Controlled glass surface */
+.glass-surface {
+  background: rgba(16, 36, 61, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+/* Focus ring accessibility */
+*:focus-visible {
+  outline: 2px solid #35c9ff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

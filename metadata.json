@@ -1,0 +1,8 @@
+{
+  "name": "ISLOMJON TECH",
+  "description": "ISLOMJON TECH — Smartphone repair services, smartphone accessories & market, device trading assistance, and professional web development solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
